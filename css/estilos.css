@@ -1,0 +1,47 @@
+body{
+    background:#eee;
+    font-family: "Times New Roman", serif;
+}
+
+.hoja{
+    width:800px;
+    margin:20px auto;
+    background:white;
+    padding:30px;
+    border:1px solid #000;
+}
+
+h1,h2{
+    text-align:center;
+}
+
+.datos{
+    margin-bottom:20px;
+}
+
+.datos label{
+    display:block;
+    margin:5px 0;
+}
+
+input[type=text],input[type=number],input[type=date],input[type=email]{
+    width:100%;
+    border:none;
+    border-bottom:1px solid black;
+}
+
+.pregunta{
+    margin:10px 0;
+}
+
+.opciones label{
+    margin-right:10px;
+}
+
+button{
+    margin-top:20px;
+    padding:10px;
+    width:100%;
+    background:black;
+    color:white;
+}
