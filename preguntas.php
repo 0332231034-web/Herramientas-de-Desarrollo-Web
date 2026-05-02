@@ -61,3 +61,4 @@ return [
 59=>"Ser Trabajador Social o Asistente Social.",
 60=>"Ser secretario(a) de una institución."
 ];
+?>

@@ -5,29 +5,29 @@ $r = $_SESSION['resultado'] ?? [];
 
 // descripciones reales
 $desc = [
-0=>"Actividad al aire libre: actividades en campo, bosques o mar.",
-1=>"Interés mecánico: trabajar con máquinas y herramientas.",
-2=>"Interés por el cálculo: trabajar con números.",
-3=>"Interés científico: investigar causas y resolver problemas.",
-4=>"Interés persuasivo: convencer y tratar con personas.",
-5=>"Interés artístico: creatividad, diseño, dibujo.",
-6=>"Interés literario: lectura y escritura.",
-7=>"Interés musical: música, canto, instrumentos.",
-8=>"Interés social: ayudar a otras personas.",
-9=>"Interés oficina: trabajo ordenado y administrativo."
+0=>"Actividad al aire libre",
+1=>"Interés mecánico",
+2=>"Interés por el cálculo",
+3=>"Interés científico",
+4=>"Interés persuasivo",
+5=>"Interés artístico",
+6=>"Interés literario",
+7=>"Interés musical",
+8=>"Interés social",
+9=>"Interés oficina"
 ];
 // SIGNIFICADO
 $detalle = [
-0=>"Actividades en campo, bosques o mar.",
-1=>"Trabajo con máquinas y herramientas.",
-2=>"Interés por números y cálculos.",
-3=>"Investigación científica.",
-4=>"Persuadir, vender, liderar.",
-5=>"Creatividad, diseño y arte.",
-6=>"Lectura y escritura.",
-7=>"Música e instrumentos.",
-8=>"Ayudar a personas.",
-9=>"Trabajo administrativo."
+    0 => "Interés y agrado por actividades en el campo, bosques o mar.",
+    1 => "Trabajar con máquinas y herramientas, construir o arreglar artefactos mecánicos y eléctricos.",
+    2 => "Agrado por trabajar con números.",
+    3 => "Investigar la razón de los hechos, descubrir causas y resolver problemas.",
+    4 => "Tratar con la gente, influir en su opinión, convencer y vender.",
+    5 => "Hacer trabajos creativos: dibujar, pintar, decorar, modelar, esculpir.",
+    6 => "Gusto por leer y expresar ideas en forma oral o escrita.",
+    7 => "Asistir a conciertos, tocar instrumentos, cantar, bailar o estudiar música.",
+    8 => "Disposición altruista: remediar necesidades del prójimo y procurar su bienestar.",
+    9 => "Trabajo de escritorio que requiere exactitud, orden y precisión."
 ];
 
 // TOP AREAS
@@ -35,40 +35,18 @@ $areas = array_keys($r);
 $top1 = $areas[0];
 $top2 = $areas[1];
 
-// COMBINACIONES COMPLETAS (TU CUADRO)
+// RECOMENDACIÓN VOCACIONAL
 $comb = [
-"01"=>"Ingenieros agrónomos, civiles, minas, petróleo",
-"02"=>"Ingenieros agrónomos, meteorólogos",
-"03"=>"Agrónomos, forestales, geólogos, veterinarios",
-"08"=>"Educación física, trabajo social",
-"12"=>"Ingenieros civiles, eléctricos, mecánicos",
-"13"=>"Ingenieros, químicos, odontólogos",
-"14"=>"Ingenieros industriales, ventas técnicas",
-"15"=>"Arquitectos, textiles",
-"17"=>"Ingeniero de sonido",
-"18"=>"Profesores técnicos",
-"23"=>"Matemáticos, físicos",
-"24"=>"Economistas",
-"25"=>"Arquitectos, ingenieros",
-"28"=>"Economistas, profesores matemáticas",
-"29"=>"Contadores, banca",
-"34"=>"Ciencias sociales, farmacéuticos",
-"35"=>"Arquitectos, médicos",
-"36"=>"Psicólogos, sociólogos",
-"37"=>"Ingeniero de sonido",
-"38"=>"Psicólogos, médicos",
-"45"=>"Diseño, cine",
-"46"=>"Abogados, periodistas",
-"47"=>"Actores, músicos",
-"48"=>"Pedagogos, trabajo social",
-"49"=>"Administradores",
-"56"=>"Escritores, actores",
-"58"=>"Profesores artes",
-"67"=>"Música, actuación",
-"68"=>"Ciencias sociales",
-"69"=>"Secretariado",
-"78"=>"Profesores música",
-"89"=>"Profesores comerciales"
+    "0" => "Ing. agrónomos\nIng. forestales\nIng. de minas\nIng. pesqueros\nGeólogos\nOficiales del ejército, marina, aviación, policía\nProf. de educación física\nPsicólogos\nAvicultores",
+    "1" => "Ing. civiles\nIng. electricistas\nIng. industriales\nIng. mecánicos\nIng. metalúrgicos\nIng. químicos\nAviadores\nTécnicos en radio y TV\nEbanistas",
+    "2" => "Auditores\nContadores públicos\nEconomistas\nEstadígrafos\nMatemáticos\nFunc. bancarios",
+    "3" => "Antropólogos\nAstrónomos\nBiólogos\nFísicos\nIng. electrónicos\nIng. químicos\nMédicos\nOdontólogos\nPsicólogos\nQuímicos\nQuímicos farmacéuticos\nTéc. de laboratorio",
+    "4" => "Abogados\nAdministradores de negocios\nDiplomáticos\nPeriodistas\nPolíticos\nAgentes de seguros\nAgentes de publicidad\nJefes de ventas\nLocutores de radio y TV",
+    "5" => "Arquitectos\nDecoradores de interiores\nDibujantes\nPintores\nEscultores\nFotógrafos",
+    "6" => "Escritores\nJuristas\nLingüistas\nPeriodistas\nProf. de letras\nTraductores",
+    "7" => "Compositores\nMúsicos\nProf. de música\nArtistas de ballet",
+    "8" => "Consejeros vocacionales\nEnfermeros\nMédicos\nPedagogos\nSacerdotes y religiosos\nTrab. sociales",
+    "9" => "Archivistas\nContadores\nMecanógrafos\nSecretarios\nTaquígrafos\nManejo de computadoras"
 ];
 
 $combo = $top1.$top2;
@@ -80,6 +58,16 @@ $combo2 = $top2.$top1;
 <div class="hoja">
 
 <h2>RESULTADOS DEL TEST</h2>
+
+<h3>DATOS DEL ALUMNO</h3>
+
+<p><strong>Apellidos:</strong></p>
+<p><?= $_SESSION['apellidos'] ?></p>
+<p><strong>Nombres:</strong> <?= $_SESSION['nombres'] ?></p>
+<p><strong>Escuela:</strong> <?= $_SESSION['escuela'] ?></p>
+<p><strong>Edad:</strong> <?= $_SESSION['edad'] ?></p>
+<p><strong>Fecha:</strong> <?= $_SESSION['fecha'] ?></p>
+<p><strong>Correo:</strong> <?= $_SESSION['correo'] ?></p>
 
 <!-- TABLA -->
 <h3>INTERÉS VOCACIONAL</h3>
@@ -113,16 +101,16 @@ $combo2 = $top2.$top1;
 <br>
 
 <!-- COMBINACION -->
-<h3>COMBINACIÓN VOCACIONAL</h3>
+<h3>RECOMENDACIÓN VOCACIONAL</h3>
 
 <?php
 if(isset($comb[$combo])){
-    echo "<p><strong>$combo:</strong> ".$comb[$combo]."</p>";
-}
-elseif(isset($comb[$combo2])){
-    echo "<p><strong>$combo2:</strong> ".$comb[$combo2]."</p>";
-}
-else{
+    echo "<p><strong>$combo:</strong><br> ".nl2br($comb[$combo])."</p>";
+}elseif(isset($comb[$combo2])){
+    echo "<p><strong>$combo2:</strong><br> ".nl2br($comb[$combo2])."</p>";
+}elseif(isset($comb["$top1"])){
+    echo nl2br($comb[(string)$top1]);
+}else{
     echo "<p>No definida</p>";
 }
 ?>
@@ -133,10 +121,12 @@ else{
 <h3>DIAGNÓSTICO</h3>
 
 <?php
-if($r[$top1] >= 20){
+if($r[$top1] >= 21){
     echo "Alto interés en ".$desc[$top1];
-}else{
+}else if($r[$top1] >= 14){
     echo "Interés moderado en ".$desc[$top1];
+}else{
+    echo "Bajo Interés en ".$desc[$top1];
 }
 ?>
 
@@ -154,8 +144,9 @@ else echo "Perfil general";
 
 <br><br>
 
-<a href="index.php">
-<button>NUEVO TEST</button>
-</a>
+<div style="display:flex; gap:10px;">
+<button onclick="window.print()" style="flex:1; padding:10px;">IMPRIMIR</button>
+<a href="index.php" style="flex:1;"><button style="width:100%; padding:10px;">NUEVO TEST</button></a>
+</div>
 
 </div>

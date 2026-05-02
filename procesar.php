@@ -47,5 +47,13 @@ $resultados[$a]=$s;
 
 arsort($resultados);
 $_SESSION['resultado']=$resultados;
+$_SESSION['apellidos'] = $apellidos;
+$_SESSION['nombres'] = $nombres;
+$_SESSION['escuela'] = $escuela;
+$_SESSION['edad'] = $edad;
+$_SESSION['fecha'] = $fecha;
+$_SESSION['correo'] = $correo;
 
 header("Location: resultado.php");
+exit;
+?>
