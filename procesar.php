@@ -54,6 +54,18 @@ $_SESSION['edad'] = $edad;
 $_SESSION['fecha'] = $fecha;
 $_SESSION['correo'] = $correo;
 
+// top areas
+$areas_keys = array_keys($resultados);
+$top1 = $areas_keys[0];
+$top2 = $areas_keys[1];
+$combo = $top1.$top2;
+
+mysqli_query($cn, "UPDATE test SET 
+    area1=$top1, 
+    area2=$top2, 
+    recomendacion='$combo'
+WHERE id=$test_id");
+
 header("Location: resultado.php");
 exit;
 ?>

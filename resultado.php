@@ -146,6 +146,7 @@ else echo "Perfil general";
 
 <div style="display:flex; gap:10px;">
 <button onclick="window.print()" style="flex:1; padding:10px;">IMPRIMIR</button>
+<a href="exportar.php" style="flex:1;" download><button style="width:100%; padding:10px;">DESCARGAR</button></a>
 <a href="index.php" style="flex:1;"><button style="width:100%; padding:10px;">NUEVO TEST</button></a>
 </div>
 
