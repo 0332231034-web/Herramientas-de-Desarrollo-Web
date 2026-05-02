@@ -1,0 +1,25 @@
+<table border='1'><tr>
+    <th>ID</th>
+    <th>Apellidos</th>
+    <th>Nombres</th>
+    <th>Escuela</th>
+    <th>Edad</th>
+    <th>Fecha</th>
+    <th>Correo</th>
+    <th>Área 1</th>
+    <th>Área 2</th>
+    <th>Recomendación</th>
+    <th>Fecha Registro</th>
+</tr><tr>
+        <td>4</td>
+        <td>Morales</td>
+        <td>Gabriel</td>
+        <td>Ingenieria de Sistemas</td>
+        <td>20</td>
+        <td>2026-05-01</td>
+        <td>gabrielsusanibar6@gmail.com</td>
+        <td>0</td>
+        <td>1</td>
+        <td>01</td>
+        <td>2026-05-01 22:00:51</td>
+    </tr></table>

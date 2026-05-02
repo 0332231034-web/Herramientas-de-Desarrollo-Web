@@ -1,11 +1,10 @@
 <?php
 include("conexion.php");
 
-header("Content-Type: application/vnd.ms-excel");
-header("Content-Disposition: attachment; filename=registro_KUDER.xls");
+$result = mysqli_query($cn, "SELECT * FROM test ORDER BY id DESC");
 
-echo "<table border='1'>";
-echo "<tr>
+$contenido = "<table border='1'>";
+$contenido .= "<tr>
     <th>ID</th>
     <th>Apellidos</th>
     <th>Nombres</th>
@@ -19,10 +18,8 @@ echo "<tr>
     <th>Fecha Registro</th>
 </tr>";
 
-$result = mysqli_query($cn, "SELECT * FROM test ORDER BY id DESC");
-
 while($row = mysqli_fetch_assoc($result)){
-    echo "<tr>
+    $contenido .= "<tr>
         <td>{$row['id']}</td>
         <td>{$row['apellidos']}</td>
         <td>{$row['nombres']}</td>
@@ -37,5 +34,11 @@ while($row = mysqli_fetch_assoc($result)){
     </tr>";
 }
 
-echo "</table>";
+$contenido .= "</table>";
+
+file_put_contents("registro_KUDER.xls", $contenido);
+
+header("Content-Type: application/vnd.ms-excel");
+header("Content-Disposition: attachment; filename=registro_KUDER.xls");
+echo $contenido;
 ?>
